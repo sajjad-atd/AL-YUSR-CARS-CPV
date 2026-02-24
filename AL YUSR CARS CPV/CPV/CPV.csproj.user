@@ -1,0 +1,16 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="14.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <PublishUrlHistory>\\10.0.0.111\general admin\Sajjad - W Drive\AL YUSR CARS CPV\|\\10.0.0.111\general admin\Sajjad - W Drive\CPV AL YUSR CARS\|\\10.0.0.111\general admin\Sajjad - W Drive\CPV AL_YUSR_CARS\|\\10.0.0.111\general admin\Sajjad - W Drive\CPV SATECH\|\\10.0.0.111\general admin\Sajjad - W Drive\CPV\</PublishUrlHistory>
+    <InstallUrlHistory>\\10.0.0.111\general admin\Sajjad - W Drive\</InstallUrlHistory>
+    <SupportUrlHistory />
+    <UpdateUrlHistory>\\10.0.0.111\general admin\Sajjad - W Drive\CPV AL YUSR CARS\|\\10.0.0.111\general admin\Sajjad - W Drive\CPV\</UpdateUrlHistory>
+    <BootstrapperUrlHistory />
+    <ErrorReportUrlHistory />
+    <FallbackCulture>en-US</FallbackCulture>
+    <VerifyUploadedFiles>false</VerifyUploadedFiles>
+  </PropertyGroup>
+  <PropertyGroup>
+    <EnableSecurityDebugging>false</EnableSecurityDebugging>
+  </PropertyGroup>
+</Project>
